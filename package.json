@@ -1,0 +1,39 @@
+{
+  "name": "opencode-research-council",
+  "version": "1.0.0",
+  "description": "15-agent AI research council for opencode: frames a daily problem in any category, debates and negotiates, and converges on the most suitable, genuinely unique method.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "agents",
+    "command",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "gen": "node scripts/gen.mjs",
+    "test": "node --test",
+    "prepack": "node scripts/gen.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ai-agents",
+    "multi-agent",
+    "research",
+    "council",
+    "debate"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satyaai1990-hub/opencode-research-council.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
